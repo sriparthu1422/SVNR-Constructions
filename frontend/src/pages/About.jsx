@@ -25,7 +25,7 @@ const About = () => {
 					transition={{ duration: 0.8 }}>
 					<h1 className='text-4xl md:text-6xl font-bold tracking-tight mb-8 leading-tight text-white'>
 						We are the leader in{' '}
-						<span className='text-stone-400'>Constructions</span>
+						<span className='text-stone-400'>Construction</span>
 					</h1>
 
 					<div className='max-w-4xl mx-auto space-y-6 text-base md:text-xl text-stone-300 font-light leading-relaxed px-2 md:px-0'>
