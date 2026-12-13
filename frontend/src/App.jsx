@@ -14,6 +14,8 @@ import BookSiteVisitModal from './components/common/BookSiteVisitModal';
 // Lazy load page components for route-level code splitting
 const Home = React.lazy(() => import('./pages/Home'));
 const About = React.lazy(() => import('./pages/About'));
+const PrivacyPolicy = React.lazy(() => import('./pages/PrivacyPolicy'));
+const TermsOfService = React.lazy(() => import('./pages/TermsOfService'));
 const Contact = React.lazy(() => import('./pages/Contact'));
 const ExploreVR = React.lazy(() => import('./pages/ExploreVR'));
 const LiveProjects = React.lazy(() => import('./pages/projects/LiveProjects'));
@@ -106,6 +108,14 @@ function AppContent() {
 							<Route
 								path='/about-us'
 								element={<About />}
+							/>
+							<Route
+								path='/privacy-policy'
+								element={<PrivacyPolicy />}
+							/>
+							<Route
+								path='/terms-of-service'
+								element={<TermsOfService />}
 							/>
 
 							<Route

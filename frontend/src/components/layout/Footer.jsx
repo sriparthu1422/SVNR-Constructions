@@ -201,16 +201,16 @@ const Footer = () => {
 						</span>
 					</p>
 					<div className='flex space-x-6'>
-						<a
-							href='#'
+						<Link
+							to='/privacy-policy'
 							className='hover:text-white transition-colors tracking-wide'>
 							Privacy Policy
-						</a>
-						<a
-							href='#'
+						</Link>
+						<Link
+							to='/terms-of-service'
 							className='hover:text-white transition-colors tracking-wide'>
 							Terms of Service
-						</a>
+						</Link>
 					</div>
 				</div>
 			</div>
